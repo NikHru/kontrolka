@@ -1,2 +1,2 @@
-URL to my repository is: 
-Command to download repository is: 
+URL to my repository is: https://github.com/NikHru/kontrolka.git
+Command to download repository is: git clone https://github.com/jan-kandrac-ssnd/kontrolka-github-a
